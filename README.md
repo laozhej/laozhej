@@ -25,6 +25,7 @@ I use Mandarin Chinese, Japanese, English, and Spanish. Feel free to say hi in a
 - 🎲 [Browse my Steam profile](https://steamcommunity.com/id/asahiarataki/) — Come talk games. Ghost of Tsushima and Red Dead Redemption 2 are two of my favorites.
 - 
 # Contact me
-Email: __lzwd2006@icloud.com__    __jiuzhe38@gmail.com__
-Discord id: *__jiuzhea__*
+Email: __lzwd2006@icloud.com__ .
+__jiuzhe38@gmail.com__.
+Discord id: *__jiuzhea__* (Please add a remark for inviting to avoid suspicious accounts)
 
